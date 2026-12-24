@@ -1,0 +1,729 @@
+[
+ {
+  "id": "market-math",
+  "title": "Counting at the market",
+  "summary": "Add and take away with fruit at the market.",
+  "subject": "Math",
+  "grade": "Grades 1–3",
+  "language": "en",
+  "color": "marigold",
+  "art": "orange",
+  "audio": "/audio/market-math.mp3",
+  "blocks": [
+   {
+    "t": "text",
+    "text": "Ma Hawa sells fruit at the market. Today you will help her count."
+   },
+   {
+    "t": "image",
+    "art": "oranges-three",
+    "alt": "Three oranges in a row on a table."
+   },
+   {
+    "t": "text",
+    "text": "Ma Hawa has three oranges on her table. She puts two more oranges beside them."
+   },
+   {
+    "t": "image",
+    "art": "oranges-five",
+    "alt": "Five oranges in a row on a table."
+   },
+   {
+    "t": "text",
+    "text": "Count them all. One, two, three, four, five. Three and two make five."
+   },
+   {
+    "t": "question",
+    "q": "Ma Hawa has 4 plums. She adds 3 more. How many plums now?",
+    "options": [
+     "6",
+     "7",
+     "8"
+    ],
+    "answer": 1,
+    "hint": "Start at 4. Count three more: 5, 6, 7."
+   },
+   {
+    "t": "heading",
+    "text": "Taking away"
+   },
+   {
+    "t": "text",
+    "text": "A boy buys two of the five oranges. Two oranges leave the table. Three oranges stay."
+   },
+   {
+    "t": "word",
+    "word": "Subtract",
+    "meaning": "To take some away and see how many are left."
+   },
+   {
+    "t": "question",
+    "q": "There are 8 bananas. A woman buys 3. How many are left?",
+    "options": [
+     "5",
+     "4",
+     "11"
+    ],
+    "answer": 0,
+    "hint": "Hold up 8 fingers. Put 3 down. Count what is left."
+   },
+   {
+    "t": "question",
+    "q": "Which one makes the number smaller?",
+    "options": [
+     "Adding more",
+     "Taking away"
+    ],
+    "answer": 1,
+    "hint": "When fruit leaves the table, is there more or less?"
+   }
+  ]
+ },
+ {
+  "id": "goat-story",
+  "title": "Hawa and the lost goat",
+  "summary": "Read a story about looking, listening and asking for help.",
+  "subject": "Stories",
+  "grade": "Grades 1–3",
+  "language": "en",
+  "color": "leaf",
+  "art": "goat",
+  "audio": "/audio/goat-story.mp3",
+  "blocks": [
+   {
+    "t": "text",
+    "text": "Hawa has a small brown goat. The goat’s name is Pepper."
+   },
+   {
+    "t": "image",
+    "art": "goat",
+    "alt": "A small brown goat with short horns standing on grass."
+   },
+   {
+    "t": "text",
+    "text": "One morning, Hawa goes to feed Pepper. The rope is there. Pepper is not."
+   },
+   {
+    "t": "text",
+    "text": "Hawa cannot see far, so she stands still and listens. She hears the river. She hears the wind in the palm trees."
+   },
+   {
+    "t": "question",
+    "q": "Why does Hawa stand still?",
+    "options": [
+     "To rest",
+     "To listen for Pepper",
+     "To hide"
+    ],
+    "answer": 1,
+    "hint": "Hawa cannot see far. What does she use to find Pepper?"
+   },
+   {
+    "t": "text",
+    "text": "Her brother Saah is deaf. He looks at the ground and points. Small goat tracks go to the garden!"
+   },
+   {
+    "t": "image",
+    "art": "tracks",
+    "alt": "Small goat footprints on the ground leading to a green garden."
+   },
+   {
+    "t": "text",
+    "text": "Hawa follows Saah. Soon she hears a sound. Baa! Pepper is eating the cassava leaves."
+   },
+   {
+    "t": "word",
+    "word": "Tracks",
+    "meaning": "The marks that feet leave on the ground."
+   },
+   {
+    "t": "text",
+    "text": "Hawa listened. Saah looked. Together they found Pepper."
+   },
+   {
+    "t": "question",
+    "q": "How did Saah help?",
+    "options": [
+     "He saw the tracks",
+     "He heard the goat",
+     "He bought a goat"
+    ],
+    "answer": 0,
+    "hint": "Saah looked at the ground. What did he see?"
+   }
+  ]
+ },
+ {
+  "id": "wash-hands",
+  "title": "Clean hands, strong body",
+  "summary": "Learn when to wash your hands, and how to do it.",
+  "subject": "Health",
+  "grade": "All grades",
+  "language": "en",
+  "color": "river",
+  "art": "hands",
+  "audio": "/audio/wash-hands.mp3",
+  "blocks": [
+   {
+    "t": "text",
+    "text": "Germs are very small living things. Some germs make us sick. We cannot see them."
+   },
+   {
+    "t": "word",
+    "word": "Germs",
+    "meaning": "Tiny living things. Some of them can make you sick."
+   },
+   {
+    "t": "text",
+    "text": "Soap and water wash germs away."
+   },
+   {
+    "t": "image",
+    "art": "hands",
+    "alt": "Two hands under clean running water with soap bubbles."
+   },
+   {
+    "t": "heading",
+    "text": "How to wash"
+   },
+   {
+    "t": "text",
+    "text": "First, wet your hands with clean water."
+   },
+   {
+    "t": "text",
+    "text": "Next, rub soap on both hands. Rub the backs, between the fingers and under the nails."
+   },
+   {
+    "t": "text",
+    "text": "Keep rubbing while you count slowly to 20. Then rinse, and let your hands dry in the air."
+   },
+   {
+    "t": "question",
+    "q": "How long do you rub your hands with soap?",
+    "options": [
+     "Count to 3",
+     "Count slowly to 20",
+     "Until lunch"
+    ],
+    "answer": 1,
+    "hint": "Germs need time to come off. Three seconds is too short."
+   },
+   {
+    "t": "heading",
+    "text": "When to wash"
+   },
+   {
+    "t": "text",
+    "text": "Wash before you eat or cook. Wash after you use the toilet. Wash after you cough or touch animals."
+   },
+   {
+    "t": "question",
+    "q": "You used the toilet. What do you do next?",
+    "options": [
+     "Eat rice",
+     "Wash with soap and water",
+     "Shake hands with a friend"
+    ],
+    "answer": 1,
+    "hint": "Germs may be on your hands. How do you take them off?"
+   }
+  ]
+ },
+ {
+  "id": "our-flag",
+  "title": "The flag of Liberia",
+  "summary": "Find out what the stripes, the star and the colors mean.",
+  "subject": "Social studies",
+  "grade": "Grades 1–3",
+  "language": "en",
+  "color": "hibiscus",
+  "art": "flag",
+  "audio": "/audio/our-flag.mp3",
+  "blocks": [
+   {
+    "t": "text",
+    "text": "Every country has a flag. This is the flag of Liberia."
+   },
+   {
+    "t": "image",
+    "art": "flag",
+    "alt": "The Liberian flag. Eleven stripes go from red to white and back again, starting and ending with red. In the top corner next to the pole is a blue square with one white star."
+   },
+   {
+    "t": "heading",
+    "text": "The stripes"
+   },
+   {
+    "t": "text",
+    "text": "The flag has 11 stripes. Six are red and five are white. They stand for the 11 people who signed the Declaration of Independence."
+   },
+   {
+    "t": "word",
+    "word": "Independence",
+    "meaning": "When a country makes its own choices and rules itself."
+   },
+   {
+    "t": "question",
+    "q": "How many stripes are on the flag?",
+    "options": [
+     "5",
+     "11",
+     "15"
+    ],
+    "answer": 1,
+    "hint": "Six red and five white. Add them together."
+   },
+   {
+    "t": "heading",
+    "text": "The star"
+   },
+   {
+    "t": "text",
+    "text": "There is one white star on a blue square. The blue square stands for Africa. The star stands for Liberia."
+   },
+   {
+    "t": "text",
+    "text": "Liberia became independent on July 26, 1847. We celebrate on July 26 every year."
+   },
+   {
+    "t": "question",
+    "q": "What does the white star stand for?",
+    "options": [
+     "Liberia",
+     "The moon",
+     "A school"
+    ],
+    "answer": 0,
+    "hint": "The blue square is Africa. Which country is the star?"
+   }
+  ]
+ },
+ {
+  "id": "two-seasons",
+  "title": "Rainy season and dry season",
+  "summary": "Learn about the two seasons and what changes in each.",
+  "subject": "Science",
+  "grade": "Grades 1–3",
+  "language": "en",
+  "color": "river",
+  "art": "rain",
+  "audio": "/audio/two-seasons.mp3",
+  "blocks": [
+   {
+    "t": "text",
+    "text": "Liberia has two seasons. One is wet. One is dry."
+   },
+   {
+    "t": "image",
+    "art": "rain",
+    "alt": "A dark cloud with heavy rain falling on a house with a zinc roof."
+   },
+   {
+    "t": "text",
+    "text": "The rainy season is from about May to October. Rain falls hard on the zinc roofs. Rivers rise."
+   },
+   {
+    "t": "text",
+    "text": "The dry season is from about November to April. The sun is hot. Roads get dusty."
+   },
+   {
+    "t": "image",
+    "art": "sun",
+    "alt": "A bright sun over a dry dusty road."
+   },
+   {
+    "t": "word",
+    "word": "Harmattan",
+    "meaning": "A dry, dusty wind. It blows from the Sahara desert in the dry season."
+   },
+   {
+    "t": "question",
+    "q": "It is July. Which season is it in Liberia?",
+    "options": [
+     "Rainy season",
+     "Dry season"
+    ],
+    "answer": 0,
+    "hint": "The rainy season is from May to October. Is July in between?"
+   },
+   {
+    "t": "text",
+    "text": "In the rainy season, stay away from fast water. In the dry season, drink more clean water."
+   },
+   {
+    "t": "question",
+    "q": "What can you feel in the dry season?",
+    "options": [
+     "Dusty wind",
+     "Rain every day",
+     "Snow"
+    ],
+    "answer": 0,
+    "hint": "Remember the wind that comes from the desert."
+   }
+  ]
+ },
+ {
+  "id": "rice-farm",
+  "title": "From rice farm to bowl",
+  "summary": "Follow a grain of rice from the farm to your food.",
+  "subject": "Science",
+  "grade": "Grades 4–6",
+  "language": "en",
+  "color": "leaf",
+  "art": "rice",
+  "audio": "/audio/rice-farm.mp3",
+  "blocks": [
+   {
+    "t": "text",
+    "text": "Many families in Liberia eat rice every day. Rice is a plant. It grows from a seed."
+   },
+   {
+    "t": "image",
+    "art": "rice",
+    "alt": "Green rice plants with heavy golden grains bending down."
+   },
+   {
+    "t": "heading",
+    "text": "On the farm"
+   },
+   {
+    "t": "text",
+    "text": "First, farmers clear the land. Then they plant the rice seeds. Rain helps the seeds grow."
+   },
+   {
+    "t": "text",
+    "text": "Birds like to eat rice. Children and families help to drive the birds away."
+   },
+   {
+    "t": "text",
+    "text": "After about four months, the rice turns gold. Now it is ready to cut."
+   },
+   {
+    "t": "word",
+    "word": "Harvest",
+    "meaning": "The time when farmers cut and collect the food they grew."
+   },
+   {
+    "t": "question",
+    "q": "What color is rice when it is ready to cut?",
+    "options": [
+     "Green",
+     "Gold",
+     "Blue"
+    ],
+    "answer": 1,
+    "hint": "It starts green. What happens after about four months?"
+   },
+   {
+    "t": "heading",
+    "text": "At home"
+   },
+   {
+    "t": "text",
+    "text": "The dry rice is beaten to take off the hard skin. Then it is washed and cooked."
+   },
+   {
+    "t": "image",
+    "art": "bowl",
+    "alt": "A bowl of white cooked rice with green cassava leaf on top."
+   },
+   {
+    "t": "question",
+    "q": "Which comes first?",
+    "options": [
+     "Cook the rice",
+     "Cut the rice",
+     "Plant the seeds"
+    ],
+    "answer": 2,
+    "hint": "Think about what the farmer does after clearing the land."
+   }
+  ]
+ },
+ {
+  "id": "feelings",
+  "title": "How do you feel?",
+  "summary": "Name your feelings and learn ways to ask for help.",
+  "subject": "Life skills",
+  "grade": "All grades",
+  "language": "en",
+  "color": "plum",
+  "art": "happy",
+  "audio": "/audio/feelings.mp3",
+  "blocks": [
+   {
+    "t": "text",
+    "text": "Everyone has feelings. Feelings can change many times in one day. All feelings are okay."
+   },
+   {
+    "t": "image",
+    "art": "happy",
+    "alt": "A smiling face."
+   },
+   {
+    "t": "text",
+    "text": "When I feel happy, I may smile, laugh or dance."
+   },
+   {
+    "t": "image",
+    "art": "sad",
+    "alt": "A face with a turned-down mouth and one tear."
+   },
+   {
+    "t": "text",
+    "text": "When I feel sad, I may cry or want to be quiet. That is okay."
+   },
+   {
+    "t": "image",
+    "art": "angry",
+    "alt": "A face with pulled-down eyebrows and a tight mouth."
+   },
+   {
+    "t": "text",
+    "text": "When I feel angry, my body may feel hot. I can stop. I can breathe in slowly, then breathe out slowly."
+   },
+   {
+    "t": "question",
+    "q": "You feel angry. What can help?",
+    "options": [
+     "Hit something",
+     "Breathe slowly",
+     "Break a cup"
+    ],
+    "answer": 1,
+    "hint": "Which one keeps you and other people safe?"
+   },
+   {
+    "t": "heading",
+    "text": "Asking for help"
+   },
+   {
+    "t": "text",
+    "text": "You can say, sign, write or point to what you need. Try this: I feel sad. Please help me."
+   },
+   {
+    "t": "text",
+    "text": "If someone hurts you or scares you, it is not your fault. Tell an adult you trust."
+   },
+   {
+    "t": "question",
+    "q": "Which is a good way to ask for help?",
+    "options": [
+     "Only by talking",
+     "Say it, sign it, write it or point to it"
+    ],
+    "answer": 1,
+    "hint": "People share their needs in many ways."
+   }
+  ]
+ },
+ {
+  "id": "letters-abc",
+  "title": "Letter sounds: A, B, C",
+  "summary": "Meet three letters, their sounds and words that start with them.",
+  "subject": "Reading",
+  "grade": "Early years",
+  "language": "en",
+  "color": "indigo",
+  "art": "book",
+  "audio": "/audio/letters-abc.mp3",
+  "blocks": [
+   {
+    "t": "heading",
+    "text": "A a"
+   },
+   {
+    "t": "text",
+    "text": "A is for apple. A is also for ant."
+   },
+   {
+    "t": "heading",
+    "text": "B b"
+   },
+   {
+    "t": "image",
+    "art": "ball",
+    "alt": "A round ball with stripes."
+   },
+   {
+    "t": "text",
+    "text": "B is for ball. B is for banana."
+   },
+   {
+    "t": "question",
+    "q": "Which word starts with B?",
+    "options": [
+     "Ball",
+     "Ant",
+     "Cup"
+    ],
+    "answer": 0,
+    "hint": "Say each word slowly. Listen, feel your lips, or look at the first letter."
+   },
+   {
+    "t": "heading",
+    "text": "C c"
+   },
+   {
+    "t": "image",
+    "art": "cup",
+    "alt": "A cup with a handle."
+   },
+   {
+    "t": "text",
+    "text": "C is for cup. C is for cassava."
+   },
+   {
+    "t": "question",
+    "q": "Which letter does “cup” start with?",
+    "options": [
+     "A",
+     "B",
+     "C"
+    ],
+    "answer": 2,
+    "hint": "Look at the first letter: c, u, p."
+   },
+   {
+    "t": "text",
+    "text": "Now find something near you that starts with A, B or C."
+   }
+  ]
+ },
+ {
+  "id": "fifteen-counties",
+  "title": "The fifteen counties",
+  "summary": "Learn the names of the counties and find your own.",
+  "subject": "Social studies",
+  "grade": "Grades 4–6",
+  "language": "en",
+  "color": "indigo",
+  "art": "map",
+  "audio": "/audio/fifteen-counties.mp3",
+  "blocks": [
+   {
+    "t": "text",
+    "text": "Liberia is divided into 15 counties. Every county has people, towns and stories."
+   },
+   {
+    "t": "word",
+    "word": "County",
+    "meaning": "A large part of a country with its own local leaders."
+   },
+   {
+    "t": "heading",
+    "text": "Say the names"
+   },
+   {
+    "t": "text",
+    "text": "Bomi. Bong. Gbarpolu. Grand Bassa. Grand Cape Mount."
+   },
+   {
+    "t": "text",
+    "text": "Grand Gedeh. Grand Kru. Lofa. Margibi. Maryland."
+   },
+   {
+    "t": "text",
+    "text": "Montserrado. Nimba. River Cess. River Gee. Sinoe."
+   },
+   {
+    "t": "image",
+    "art": "star",
+    "alt": "One white star on a blue square, like the star on the Liberian flag."
+   },
+   {
+    "t": "text",
+    "text": "Monrovia is the capital city. It is in Montserrado County."
+   },
+   {
+    "t": "question",
+    "q": "How many counties does Liberia have?",
+    "options": [
+     "11",
+     "15",
+     "26"
+    ],
+    "answer": 1,
+    "hint": "The names came in three groups of five."
+   },
+   {
+    "t": "question",
+    "q": "Which county is Monrovia in?",
+    "options": [
+     "Lofa",
+     "Sinoe",
+     "Montserrado"
+    ],
+    "answer": 2,
+    "hint": "It starts with the same three letters as Monrovia."
+   },
+   {
+    "t": "text",
+    "text": "Which county do you live in? Tell a friend, or write it down."
+   }
+  ]
+ },
+ {
+  "id": "fair-sharing",
+  "title": "Sharing fairly",
+  "summary": "Put things into equal groups. This is called division.",
+  "subject": "Math",
+  "grade": "Grades 4–6",
+  "language": "en",
+  "color": "plum",
+  "art": "share",
+  "audio": "/audio/fair-sharing.mp3",
+  "blocks": [
+   {
+    "t": "text",
+    "text": "Three friends have six pieces of sugar cane. They want to share fairly."
+   },
+   {
+    "t": "word",
+    "word": "Equal",
+    "meaning": "The same amount for everyone."
+   },
+   {
+    "t": "image",
+    "art": "share",
+    "alt": "Six dots in three circles. Each circle has two dots."
+   },
+   {
+    "t": "text",
+    "text": "Give one piece to each friend. Then give one more to each friend. Now each friend has two."
+   },
+   {
+    "t": "text",
+    "text": "Six shared by three is two. We write it like this: 6 ÷ 3 = 2."
+   },
+   {
+    "t": "question",
+    "q": "Ten bananas are shared by 2 children. How many does each child get?",
+    "options": [
+     "2",
+     "5",
+     "8"
+    ],
+    "answer": 1,
+    "hint": "Give one to each child again and again until all ten are gone."
+   },
+   {
+    "t": "question",
+    "q": "Twelve books are shared by 4 classes. How many does each class get?",
+    "options": [
+     "3",
+     "4",
+     "6"
+    ],
+    "answer": 0,
+    "hint": "Count in fours: 4, 8, 12. How many jumps?"
+   },
+   {
+    "t": "text",
+    "text": "Try it with stones or bottle tops. Make equal groups and count them."
+   }
+  ]
+ }
+]

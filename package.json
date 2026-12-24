@@ -1,0 +1,22 @@
+{
+  "name": "learn-together-liberia",
+  "version": "1.0.0",
+  "description": "Accessible, offline-first learning tools for learners with disabilities in Liberia",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning server/index.js",
+    "dev": "DEV=1 node --disable-warning=ExperimentalWarning --watch server/index.js",
+    "admin": "node --disable-warning=ExperimentalWarning server/cli.js create-admin",
+    "demo": "DATA_DIR=./data-demo node --disable-warning=ExperimentalWarning server/cli.js demo && DATA_DIR=./data-demo npm start",
+    "backup": "node --disable-warning=ExperimentalWarning server/cli.js backup",
+    "test": "node --disable-warning=ExperimentalWarning --test \"test/*.test.js\"",
+    "test:e2e": "node --disable-warning=ExperimentalWarning test/e2e.mjs"
+  },
+  "devDependencies": {
+    "axe-core": "^4.14.1"
+  }
+}
