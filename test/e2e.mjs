@@ -27,9 +27,10 @@ const voice = () => {
   Object.defineProperty(window, 'speechSynthesis', { value: synth }); window.SpeechSynthesisUtterance = class { constructor(t) { this.text = t; } };
 };
 const problems = [];
-async function open({ user, secret = 'try-the-demo', ...opt } = {}) {
+async function open({ user, secret = 'try-the-demo', keepLocal, ...opt } = {}) {
   const ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, ...opt });
   await ctx.addInitScript(voice);
+  if (keepLocal) await ctx.route('**/api/me/prefs', (r) => r.fulfill({ json: { ok: true } }));
   const page = await ctx.newPage();
   page.setDefaultTimeout(8000);
   page.on('pageerror', (e) => problems.push(`${page.url()} ${e.message}`));
@@ -180,17 +181,24 @@ const tests = {
     for (const t of [themes[0], themes[3]]) jobs.push(['demo-teacher', t, ['/teach', '/teach/lessons', '/teach/signs', '/teach/edit/new', '/teach/learner/4', '/password']], ['demo-admin', t, ['/admin']]);
     const found = [];
     await Promise.all(jobs.map(async ([user, prefs, paths]) => {
-      const { ctx, page } = await open({ user, viewport: { width: 340, height: 700 }, bypassCSP: true, serviceWorkers: 'block' });
-      await ctx.addInitScript((p) => localStorage.setItem('prefs', JSON.stringify(p)), prefs);
+      // Two themes share one account here, so keep each one's settings on its own device.
       if (user) app.db.run("UPDATE users SET prefs='{}' WHERE username=?", user);
+      const { ctx, page } = await open({ user, keepLocal: true, viewport: { width: 340, height: 700 }, bypassCSP: true, serviceWorkers: 'block' });
+      await ctx.addInitScript((p) => localStorage.setItem('prefs', JSON.stringify(p)), prefs);
       for (const p of paths) {
         await visit(page, p); await page.waitForTimeout(150);
         // The tab bar floats over content that can be scrolled clear of it; axe only sees one moment.
         await page.evaluate(() => { document.getElementById('tabs').style.position = 'static'; });
         await page.evaluate(axe);
         const r = await page.evaluate(() => axe.run(document, { runOnly: ['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa'] }));
+        assert.equal(await page.evaluate(() => document.documentElement.dataset.size), String(prefs.size || 1));
         const wide = await page.evaluate(() => document.documentElement.scrollWidth - innerWidth);
         if (wide > 1) found.push(`${p} ${JSON.stringify(prefs)} is ${wide}px too wide: ${await page.evaluate(() => [...document.querySelectorAll('body *')].filter((e) => e.getBoundingClientRect().right > innerWidth + 1 && !e.closest('.table')).slice(-2).map((e) => e.outerHTML.slice(0, 90)).join(' | '))}`);
+        const split = await page.evaluate(() => [...document.querySelectorAll('.btn > span, h1, h2, h3')].filter((el) => {
+          const t = el.firstChild; if (t?.nodeType !== 3 || !el.offsetParent) return false;
+          return [...t.data.matchAll(/[^\s-]+/g)].some((m) => { const g = document.createRange(); g.setStart(t, m.index); g.setEnd(t, m.index + m[0].length); return new Set([...g.getClientRects()].map((q) => Math.round(q.top))).size > 1; });
+        }).map((el) => el.textContent));
+        if (split.length) found.push(`${p} ${JSON.stringify(prefs)} breaks a word: ${split}`);
         for (const v of r.violations) found.push(`${p} ${prefs.theme}: ${v.id} ${v.nodes.slice(0, 2).map((n) => n.html.slice(0, 120) + ' ' + (n.any[0]?.message || '')).join(' | ')}`);
       }
       await ctx.close();
